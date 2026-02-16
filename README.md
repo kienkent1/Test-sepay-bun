@@ -9,8 +9,8 @@ bun install
 To run:
 
 ```bash
-**run**
+# run
 bun start
-**run debug**
+# run debug
 bun run debug
 ```
